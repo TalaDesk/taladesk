@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="TalaDesk.Application/TalaDesk.Application.csproj" />
+  <Project Path="TalaDesk.Domain/TalaDesk.Domain.csproj" />
+  <Project Path="TalaDesk.Infrastructure/TalaDesk.Infrastructure.csproj" />
+  <Project Path="TalaDesk.Client/TalaDesk.Client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TalaDesk.Server/TalaDesk.Server.csproj" />
+</Solution>
