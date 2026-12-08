@@ -19,7 +19,7 @@
   <ItemGroup>
     <ProjectReference Include="..\TalaDesk.Application\TalaDesk.Application.csproj" />
     <ProjectReference Include="..\TalaDesk.Infrastructure\TalaDesk.Infrastructure.csproj" />
-   <ProjectReference Include="..\TalaDesk.Client\TalaDesk.Client.esproj">
+	  <ProjectReference Include="..\TalaDesk.Client\TalaDesk.Client.esproj" Condition="'$(DOTNET_RUNNING_IN_CONTAINER)' != 'true'">
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
   </ItemGroup>
