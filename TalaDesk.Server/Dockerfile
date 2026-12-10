@@ -1,4 +1,4 @@
-FROM  mcr.microsoft.com/dotnet/sdk:10.0 as build
+FROM  mcr.microsoft.com/dotnet/sdk:10.0 AS build
 
 WORKDIR /src
 
@@ -16,6 +16,4 @@ COPY --from=build /src/out ./
 USER $APP_UID
 
 ENTRYPOINT ["dotnet", "TalaDesk.Server.dll"]
-
-
 
