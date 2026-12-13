@@ -22,6 +22,15 @@ services:
       ASPNETCORE_ENVIRONMENT: Development
     depends_on:
       - database
+  
+  node:
+     build:
+       context: TalaDesk.Client
+       dockerfile: Dockerfile
+     ports:
+      - "127.0.0.1:3000:8080"
+     depends_on:
+      - api
 
       
  
