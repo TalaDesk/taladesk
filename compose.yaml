@@ -22,8 +22,7 @@ services:
       ASPNETCORE_ENVIRONMENT: Development
     depends_on:
       - database
-  
-  node:
+  web:
      build:
        context: TalaDesk.Client
        dockerfile: Dockerfile
